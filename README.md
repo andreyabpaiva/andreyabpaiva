@@ -17,11 +17,6 @@
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=andreyabpaiva&theme=onedark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-##
-<!--[![](https://visitcount.itsvg.in/api?id=andreyabpaiva&icon=0&color=0)](https://visitcount.itsvg.in)-->
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andreya-paiva-0438252a2/) 
+## 🌐 social media
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andreya-paiva-0438252a2/) 
 
